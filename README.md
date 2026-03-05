@@ -1,7 +1,7 @@
 # Projet TP Git
 
-**Nom du projet : À REMPLACER PAR LE GROUPE**
+**TP1 - AMANDINE/ TIM / ARNAUD**
 
 Bienvenue dans ce petit TP Git.
 
-Vous modifierez plusieurs fichiers simples via différents tickets.
+Nous sommes le groupe 5
